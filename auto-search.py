@@ -18,21 +18,21 @@ def auto_search(query, new_window=False, autoraise=True):
             keyboard.send("enter")
             print(f"Searching {query}...")
         else:
-            mew_tab = webbrowser.open("about:blank", new=1, autoraise=True)
+            webbrowser.open("about:blank", new=1, autoraise=True)
             keyboard.send("ctrl+l")
             pyautogui.typewrite(query)
             keyboard.send("enter")
             print(f"Searching {query}...")
     else:
         if new_window == True:
-            new_tab = webbrowser.open("about:blank", new=1, autoraise=False)
+            webbrowser.open("about:blank", new=1, autoraise=False)
             keyboard.send("ctrl+l")
             pyautogui.typewrite(query)
             keyboard.send("enter")
             print(f"Searching {query}...")
             
         else:
-            new_tab = webbrowser.open("about:blank", new=0, autoraise=False)
+            webbrowser.open("about:blank", new=0, autoraise=False)
             keyboard.send("ctrl+l")
             pyautogui.typewrite(query)
             keyboard.send("enter")
